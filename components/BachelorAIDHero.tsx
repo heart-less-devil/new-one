@@ -71,6 +71,7 @@ const BachelorAIDHero = () => {
               <div className="text-xs font-bold mb-2 text-[#ffd700]">PROGRAM DETAILS</div>
               <div className="text-xs leading-tight space-y-1">
                 <div>120-128 Credits</div>
+                <div className="text-[#ffd700] font-semibold">Tuition Fee: €12,000, Per Academic Year</div>
                 <div>Trimester System</div>
                 <div>Hybrid Learning</div>
               </div>
